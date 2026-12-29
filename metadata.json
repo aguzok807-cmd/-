@@ -1,0 +1,6 @@
+{
+  "name": "У Алимурата и Мадины — Архыз",
+  "description": "Сайт-меню с корзиной и прокатом тюбинга для горного кафе «У Алимурата и Мадины» на Софийской поляне в Архызе.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
